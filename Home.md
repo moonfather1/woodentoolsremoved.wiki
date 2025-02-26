@@ -1,1 +1,3 @@
-Welcome to the woodentoolsremoved wiki!
+This minecraft mod replaces silly wooden tools and tree punching with more reasonable options.
+
+Click pages to the right to continue...
